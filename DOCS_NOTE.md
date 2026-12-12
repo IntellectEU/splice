@@ -1,0 +1,3 @@
+# Testing
+
+See TESTING.md.
